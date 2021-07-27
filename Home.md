@@ -1,14 +1,15 @@
 Este repositório foi desenvolvido como atividade didática para a matéria Sistemas Embarcados 2021 (EESC-USP).
 
 ***
-Objetivo: Controlar o acesso de funcionários em grandes obras.
+### Contextualização
+**Objetivo:** Controlar o acesso de funcionários em grandes obras.
 
-Premissas e requisitos:
+**Premissas e requisitos:**
 1. Existem n portões de entrada/saída;
 1. Não é possível entrar ou sair duas vezes consecutivas;
 1. Os sistemas estão conectados a um único banco de dados.
 ***
-Desenvolvimento:
+### Desenvolvimento
 
 O projeto se divide em 3 grandes partes:
 
@@ -19,20 +20,24 @@ Um container com banco de dados SQl que contém a Tabela de Funcionários, a Tab
 1. **Sistemas Embarcados** (Docker / Python / Pandas / SQLA):
 	Três containers com Python 3.8 e as bibliotecas necessárias para simular o Portão de Entrada 1, o Portão de Entrada 2 e o Portão de Entrada 3. Para cada novo portão, um container é preciso para simular o sistema embarcado.
 ***
-Instruções
+### Informações
 	
 No arquivo *docker-compose.yml* temos 5 containers mapeados (banco de dados, computador do gestor e 3 portões de acesso) conectados na rede embarcados que usa o driver bridge para a conexão. Para cada portão de acesso novo, um container deve ser configurado neste arquivo, com isso respeitados o requisito número 1.
 
 |Comando | Função|
 |---|----|
-|docker-compose build | configurar o docker |
+| docker-compose build | configurar o docker |
 | docker-compose up | rodar os containers mapeados |
 | docker ps | lista os containers em execução |
 | docker exec -it < NOME DO CONTAINER > bash | acessa o container escolhido |
 | python filename.py | executa o arquivo python com o programa específico para o container escolhido |
 
-| Nome do Container| Conteúdo | Arquivo Python|
+| Nome do Container| Conteúdo | Arquivo Python / Comando|
 |---|---|---|
-| database | Parte 1 - banco de dados |
+| database | Parte 1 - banco de dados | mysql |
 | gestor | Parte 2 - computador do gestor | gestor.py|
 | ponto1 | Parte 3 - portão de acesso número 1| registro_pontos.py|
+| ponto2 | Parte 3 - portão de acesso número 2| registro_pontos.py|
+| ponto3 | Parte 3 - portão de acesso número 3| registro_pontos.py|
+
+***
