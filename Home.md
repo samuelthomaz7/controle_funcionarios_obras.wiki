@@ -6,7 +6,7 @@ Este repositório foi desenvolvido como atividade didática para a matéria Sist
 
 **Premissas e requisitos:**
 1. Existem n portões de entrada/saída;
-1. Não é possível entrar ou sair duas vezes consecutivas;
+1. Não é possível entrar/entrar ou sair/sair;
 1. Os sistemas estão conectados a um único banco de dados.
 ***
 ### Desenvolvimento
