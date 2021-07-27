@@ -13,6 +13,8 @@ Este repositório foi desenvolvido como atividade didática para a matéria Sist
 
 O projeto se divide em 3 grandes partes:
 
+![project_diagram](https://github.com/samuelthomaz7/controle_funcionarios_obras/blob/main/wiki_images/diagrama-projeto.jpeg)
+
 1. **Banco de Dados** (Docker / MySQL): 
 Um container com banco de dados SQl que contém a Tabela de Funcionários, a Tabela de Obras e a Tabela de Pontos do Funcionário. Pode ser usado na nuvem ou em um servidor local. *Observação - Neste trabalho utilizamos o docker para simular um computador, pois o período de testes da ferramenta de banco de dados online FreeSQL expirou antes da conclusão do projeto.*
 1. **Computador do Gestor** (Docker / Python / Pandas / SQLA):
